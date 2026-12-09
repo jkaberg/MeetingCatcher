@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed-icon version (Android 13+): bubble with calendar band and the check cut out. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M33,36h42a5,5 0,0 1,5 5v26a5,5 0,0 1,-5 5h-24l-10,9v-9h-8a5,5 0,0 1,-5 -5v-26a5,5 0,0 1,5 -5zM28,47v1h52v-1zM40,57L50,63.5L64.5,50.5L67.5,53.5L50,68.5L38,61z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M40,31h4v10h-4zM64,31h4v10h-4z" />
+</vector>

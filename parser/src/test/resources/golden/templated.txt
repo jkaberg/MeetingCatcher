@@ -1,0 +1,727 @@
+=== t01
+sender: Tannklinikk
+received: 2025-12-16T13:04:31.503000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-01-06T10:15
+expect.subject: Nora
+---
+Hei. Vi har satt av tid hos Tannpleier Kari Lund for Nora Nordmann Hansen, Tir 06.01.2026 Kl. 10:15. Ved endringer, vennligst ta kontakt på tlf 00 00 00 00 senest 24h før timen.
+Betalende pasienter vil ved uteblivelse bli belastet et gebyr. Mvh post@example.no
+
+=== t02
+sender: Tannklinikk
+received: 2026-01-04T10:16:14.666000+01:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-01-06T10:15
+expect.subject: Nora
+---
+Vi minner om timeavtale for Nora Nordmann hos oss Tir 06.01.2026 Kl. 10:15. Mvh Solberg Tannklinikk, tlf 00 00 00 00. post@example.no
+Voksne, betalende pasienter vil bli debitert 780,- ved uteblivelse eller avbestilling senere enn 24 timer før avtalen.
+
+=== t03
+sender: Tannklinikk
+received: 2026-01-06T09:15:53.270000+01:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-01-06T10:15
+expect.subject: Nora
+---
+Hei. Vi minner om timeavtale for Nora Nordmann, Tir 06.01.2026 Kl. 10:15. Mvh Solberg Tannklinikk 00 00 00 00.
+
+=== t04
+sender: Tannklinikk
+received: 2026-03-05T15:53:53.069000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-03-20T10:30
+expect.subject: Ola
+---
+Hei. Vi har satt av tid hos Tannpleier Anne Dahl Berg for Ola Nordmann Hansen, Fre 20.03.2026 Kl. 10:30. Ved endringer, vennligst ta kontakt på tlf 00 00 00 00 senest 24 timer før avtalen.
+Betalende pasienter vil ved uteblivelse bli belastet et gebyr. Mvh post@example.no
+
+=== t05
+sender: Tannklinikk
+received: 2026-03-09T11:37:52.732000+01:00
+mode: strict
+expect.kind: UPDATE
+expect.start: 2026-03-23T10:30
+expect.subject: Ola
+---
+OBS! Vi har flyttet timen for Ola fordi han var satt opp på en dag tannpleier ikke er på jobb. Vi har reservert en NY timeavtale for Ola Nordmann hos oss Man 23.03.2026 Kl. 10:30. Kontakt oss dersom timen ikke passer. Mvh Solberg tannklinikk 00 00 00 00.
+
+=== t06
+sender: Tannklinikk
+received: 2026-03-20T10:35:26.909000+01:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-03-23T10:30
+expect.subject: Ola
+---
+Vi minner om timeavtale for Ola Nordmann hos oss Man 23.03.2026 Kl. 10:30. Mvh Solberg Tannklinikk, tlf 00 00 00 00. post@example.no
+Voksne, betalende pasienter vil belastes kr 800 ved uteblivelse eller avbestilling senere enn 24 timer før avtalen.
+
+=== t07
+sender: Tannklinikk
+received: 2026-04-08T09:59:48.176000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-04-24T13:00
+expect.subject: Ola
+---
+Hei. Vi har satt av tid hos Tannpleier Anne Dahl Berg for Ola Nordmann Hansen, Fre 24.04.2026 Kl. 13:00. Ved endringer, vennligst ta kontakt på tlf 00 00 00 00 senest 24 timer før avtalen.
+Betalende pasienter vil ved uteblivelse bli belastet et gebyr. Mvh post@example.no
+
+=== t08
+sender: Tannklinikk
+received: 2026-04-22T13:03:18.967000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-04-24T13:00
+expect.subject: Ola
+---
+Vi minner om timeavtale for Ola Nordmann hos oss Fre 24.04.2026 Kl. 13:00. Mvh Solberg Tannklinikk, tlf 00 00 00 00. post@example.no
+Voksne, betalende pasienter vil belastes kr 800 ved uteblivelse eller avbestilling senere enn 24 timer før avtalen.
+
+=== t09
+sender: Tannklinikk
+received: 2026-04-23T08:27:31.457000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-05-05T13:10
+expect.subject: Ola
+---
+Vi minner om timeavtale for Ola Nordmann hos oss Tir 05.05.2026 Kl. 13:10. Mvh Solberg tannklinikk 00 00 00 00.
+
+=== t10
+sender: Tannklinikk
+received: 2026-04-23T08:27:31.926000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-05-05T13:10
+expect.subject: Ola
+---
+Hei. Vi har satt av tid hos Tannpleier Anne Dahl Berg for Ola Nordmann Hansen, Tir 05.05.2026 Kl. 13:10. Ved endringer, vennligst ta kontakt på tlf 00 00 00 00 senest 24 timer før avtalen.
+Betalende pasienter vil ved uteblivelse bli belastet et gebyr. Mvh post@example.no
+
+=== t11
+sender: Tannklinikk
+received: 2026-05-03T13:12:33.956000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-05-05T13:10
+expect.subject: Ola
+---
+Vi minner om timeavtale for Ola Nordmann hos oss Tir 05.05.2026 Kl. 13:10. Mvh Solberg Tannklinikk, tlf 00 00 00 00. post@example.no
+Voksne, betalende pasienter vil belastes kr 800 ved uteblivelse eller avbestilling senere enn 24 timer før avtalen.
+
+=== t12
+sender: Tannklinikk
+received: 2026-05-05T12:11:20.020000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-05-05T13:10
+expect.subject: Ola
+---
+Hei. Vi minner om timeavtale for Ola Nordmann, Tir 05.05.2026 Kl. 13:10. Mvh Solberg Tannklinikk 00 00 00 00.
+
+=== t13
+sender: Tannklinikk
+received: 2026-06-19T07:40:40.056000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-07-03T09:25
+expect.subject: Nora
+---
+Hei. Vi har satt av tid hos Tannpleier Kari Lund for Nora Nordmann Hansen, Fre 03.07.2026 Kl. 09:25. Ved endringer, vennligst ta kontakt på tlf 00 00 00 00 senest 24 timer før avtalen.
+Betalende pasienter vil ved uteblivelse bli belastet et gebyr. Mvh post@example.no
+
+=== t14
+sender: Tannklinikk
+received: 2026-06-30T10:30:55.496000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-08-13T10:30
+expect.subject: Nora
+---
+Hei. Vi har satt av tid hos Tannpleier Kari Lund for Nora Nordmann Hansen, Tor 13.08.2026 Kl. 10:30. Ved endringer, vennligst ta kontakt på tlf 00 00 00 00 senest 24 timer før avtalen.
+Betalende pasienter vil ved uteblivelse bli belastet et gebyr. Mvh post@example.no
+
+=== t15
+sender: Tannklinikk
+received: 2026-08-11T10:31:09.733000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-08-13T10:30
+expect.subject: Nora
+---
+Vi minner om timeavtale for Nora Nordmann hos oss Tor 13.08.2026 Kl. 10:30. Mvh Solberg Tannklinikk, tlf 00 00 00 00. post@example.no
+Voksne, betalende pasienter vil belastes kr 800 ved uteblivelse eller avbestilling senere enn 24 timer før avtalen.
+
+=== t16
+sender: Tannklinikk
+received: 2026-09-10T08:38:05.368000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-09-10T09:00
+expect.subject: Per
+---
+Vi minner om timeavtale for Per Nordmann hos oss Tor 10.09.2026 Kl. 09:00. Mvh Solberg Tannklinikk, tlf 00 00 00 00. post@example.no
+Voksne, betalende pasienter vil belastes kr 800 ved uteblivelse eller avbestilling senere enn 24 timer før avtalen.
+
+=== t17
+sender: Tannklinikk
+received: 2026-09-10T09:22:10.748000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-10-15T08:10
+expect.subject: Per
+---
+Vi minner om timeavtale for Per Nordmann hos oss Tor 15.10.2026 Kl. 08:10. Mvh Solberg tannklinikk 00 00 00 00.
+
+=== t18
+sender: Tannklinikk
+received: 2026-10-13T08:11:20.791000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-10-15T08:10
+expect.subject: Per
+---
+Vi minner om timeavtale for Per Nordmann hos oss Tor 15.10.2026 Kl. 08:10. Mvh Solberg Tannklinikk, tlf 00 00 00 00. post@example.no
+Voksne, betalende pasienter vil belastes kr 800 ved uteblivelse eller avbestilling senere enn 24 timer før avtalen.
+
+=== t19
+sender: Tannklinikk
+received: 2026-10-13T08:33:16.820000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-10-26T13:55
+expect.subject: Per
+---
+Hei. Vi har satt av tid hos Tannpleier Anne Dahl Berg for Per Nordmann Hansen, Man 26.10.2026 Kl. 13:55. Ved endringer, vennligst ta kontakt på tlf 00 00 00 00 senest 24 timer før avtalen.
+Betalende pasienter vil ved uteblivelse bli belastet et gebyr. Mvh post@example.no
+
+=== t20
+sender: Tannklinikk
+received: 2026-10-13T08:33:17.327000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-10-26T14:25
+expect.subject: Ola
+---
+Hei. Vi har satt av tid hos Tannpleier Anne Dahl Berg for Ola Nordmann Hansen, Man 26.10.2026 Kl. 14:25. Ved endringer, vennligst ta kontakt på tlf 00 00 00 00 senest 24 timer før avtalen.
+Betalende pasienter vil ved uteblivelse bli belastet et gebyr. Mvh post@example.no
+
+=== t21
+sender: Tannklinikk
+received: 2026-10-23T13:58:31.456000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-10-26T13:55
+expect.subject: Per
+---
+Vi minner om timeavtale for Per Nordmann hos oss Man 26.10.2026 Kl. 13:55. Mvh Solberg Tannklinikk, tlf 00 00 00 00. post@example.no
+Voksne, betalende pasienter vil belastes kr 800 ved uteblivelse eller avbestilling senere enn 24 timer før avtalen.
+
+=== t22
+sender: Tannklinikk
+received: 2026-10-23T14:26:00.030000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-10-26T14:25
+expect.subject: Ola
+---
+Vi minner om timeavtale for Ola Nordmann hos oss Man 26.10.2026 Kl. 14:25. Mvh Solberg Tannklinikk, tlf 00 00 00 00. post@example.no
+Voksne, betalende pasienter vil belastes kr 800 ved uteblivelse eller avbestilling senere enn 24 timer før avtalen.
+
+=== t23
+sender: Helsenorge
+received: 2025-11-20T14:00:11.276000+01:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2025-11-24T14:00
+---
+Lars Erik Jon, husk timeavtalen 24.11.2025, kl. 14:00. Logg inn på Helsenorge for å se mer.
+
+=== t24
+sender: Helsenorge
+received: 2026-03-04T13:50:06.497000+01:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-03-06T13:50
+expect.subject: Per
+---
+Husk Per sin time hos ST. EKSEMPEL HOSPITAL HF 06.03.2026, kl. 13:50.
+
+=== t25
+sender: Helsenorge
+received: 2026-03-04T14:00:22.312000+01:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-03-06T14:00
+expect.subject: Per
+---
+Husk Per sin time hos ST. EKSEMPEL HOSPITAL HF 06.03.2026, kl. 14:00.
+
+=== t26
+sender: Helsenorge
+received: 2026-03-10T09:00:18.435000+01:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-03-12T09:00
+expect.subject: Ola
+---
+Husk Ola sin time hos ST. EKSEMPEL HOSPITAL HF 12.03.2026, kl. 09:00.
+
+=== t27
+sender: Helsenorge
+received: 2026-03-10T09:10:06.158000+01:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-03-12T09:10
+expect.subject: Per
+---
+Husk Per sin time hos ST. EKSEMPEL HOSPITAL HF 12.03.2026, kl. 09:10.
+
+=== t28
+sender: Helsenorge
+received: 2026-03-10T09:30:14.717000+01:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-03-12T09:30
+expect.subject: Per
+---
+Husk Per sin time hos ST. EKSEMPEL HOSPITAL HF 12.03.2026, kl. 09:30.
+
+=== t29
+sender: Helsenorge
+received: 2026-04-08T09:50:07.694000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-04-10T09:50
+expect.subject: Per
+---
+Husk Per sin time hos ST. EKSEMPEL HOSPITAL HF 10.04.2026, kl. 09:50.
+
+=== t30
+sender: Helsenorge
+received: 2026-04-08T10:20:10.155000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-04-10T10:15
+expect.subject: Per
+---
+Husk Per sin time hos ST. EKSEMPEL HOSPITAL HF 10.04.2026, kl. 10:15.
+
+=== t31
+sender: Helsenorge
+received: 2026-04-21T09:05:19.047000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-04-23T09:00
+expect.subject: Ola
+---
+Husk Ola sin time hos ST. EKSEMPEL HOSPITAL HF 23.04.2026, kl. 09:00.
+
+=== t32
+sender: Helsenorge
+received: 2026-04-25T11:07:58.051000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-05-13T09:50
+expect.subject: Ola
+---
+Ola har fått time hos Eksempel Legesenter AS 13.05.2026, kl. 09:50. Logg inn på Helsenorge for å se mer.
+
+=== t33
+sender: Helsenorge
+received: 2026-05-11T09:50:09.763000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-05-13T09:50
+expect.subject: Ola
+---
+Husk at Ola har en timeavtale med Eksempel Legesenter AS 13.05.2026, kl. 09:50.
+
+=== t34
+sender: Helsenorge
+received: 2026-08-04T09:50:10.226000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-08-06T09:50
+expect.subject: Ola
+---
+Husk Ola sin time hos ST. EKSEMPEL HOSPITAL HF 06.08.2026, kl. 09:50.
+
+=== t35
+sender: Helsenorge
+received: 2026-09-21T09:17:06.213000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-09-21T13:00
+expect.subject: Nora
+---
+Nora har fått time hos Eksempel Legesenter AS 21.09.2026, kl. 13:00. Logg inn på Helsenorge for å se mer.
+
+=== t36
+sender: Helsenorge
+received: 2026-09-29T09:05:48.563000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-10-01T09:00
+expect.subject: Ola
+---
+Husk Ola sin time hos ST. EKSEMPEL HOSPITAL HF 01.10.2026, kl. 09:00.
+
+=== t37
+sender: Helsenorge
+received: 2026-11-17T10:48:33.432000+01:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-11-19T10:30
+expect.subject: Ola
+---
+Husk Ola sin time hos ST. EKSEMPEL HOSPITAL HF 19.11.2026, kl. 10:30.
+
+=== t38
+sender: Trondertaxi
+received: 2025-11-09T20:29:08.109000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2025-11-10T06:35
+---
+Trøndertaxi bekrefter flytaxi fra:
+EKSEMPELVEGEN 6
+7037 TRONDHEIM.
+Beregnet hentetidspunkt er:
+Kl. 06:35 den 10.11.2025.
+Mvh Trøndertaxi.
+
+=== t39
+sender: Trondertaxi
+received: 2025-11-10T08:58:40.310000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2025-11-10T16:55
+---
+Trøndertaxi bekrefter flytaxi fra:
+TRONDHEIM LUFTHAVN VÆRNES
+LUFTHAVNVEIEN 22
+7502 STJØRDAL.
+Beregnet hentetidspunkt er:
+Kl. 16:55 den 10.11.2025.
+
+Mvh Trøndertaxi.
+
+=== t40
+sender: Trondertaxi
+received: 2025-11-20T20:11:12.797000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2025-11-21T08:51
+---
+Trøndertaxi bekrefter flytaxi fra:
+EKSEMPELVEGEN 6
+7037 TRONDHEIM.
+Beregnet hentetidspunkt er:
+Kl. 08:51 den 21.11.2025.
+Mvh Trøndertaxi.
+
+=== t41
+sender: Trondertaxi
+received: 2025-11-22T07:08:49.887000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2025-11-22T11:50
+---
+Trøndertaxi bekrefter flytaxi fra:
+TRONDHEIM LUFTHAVN VÆRNES
+LUFTHAVNVEIEN 22
+7502 STJØRDAL.
+Beregnet hentetidspunkt er:
+Kl. 11:50 den 22.11.2025.
+
+Mvh Trøndertaxi.
+
+=== t42
+sender: Trondertaxi
+received: 2026-06-16T20:09:10.965000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-06-17T06:24
+---
+Trøndertaxi bekrefter flytaxi fra:
+EKSEMPELVEGEN 6
+7037 TRONDHEIM.
+Beregnet hentetidspunkt er:
+Kl. 06:24 den 17.06.2026.
+Mvh Trøndertaxi.
+
+=== t43
+sender: Trondertaxi
+received: 2026-06-17T20:22:22.586000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-06-18T06:21
+---
+Trøndertaxi bekrefter flytaxi fra:
+EKSEMPELVEGEN 6
+7037 TRONDHEIM.
+Beregnet hentetidspunkt er:
+Kl. 06:21 den 18.06.2026.
+Mvh Trøndertaxi.
+
+=== t44
+sender: Trondertaxi
+received: 2026-06-18T08:47:36.509000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-06-18T16:55
+---
+Trøndertaxi bekrefter flytaxi fra:
+TRONDHEIM LUFTHAVN VÆRNES
+LUFTHAVNVEIEN 22
+7502 STJØRDAL.
+Beregnet hentetidspunkt er:
+Kl. 16:55 den 18.06.2026.
+
+Mvh Trøndertaxi.
+
+=== t45
+sender: NTE Telekom
+received: 2025-11-26T12:51:29.803000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2025-12-11T01:00
+expect.end: 2025-12-11T06:00
+---
+Hei,
+
+Den 11.12.2025 fra kl. 01:00 til kl. 06:00 vil det bli utført arbeid i fibernettet.
+Berørt adresse er: Eksempelvegen 6.
+
+Dette arbeidet kan føre til at Altibox-tjenestene blir ustabile eller utilgjengelige i det nevnte tidsrommet. Ved problemer, vennligst ta strømmen av og sett den tilbake på både hjemmesentralen og dekoderen.
+
+Dersom problemene vedvarer, kontakt NTE Kundeservice på 00 00 00 00.
+
+Med vennlig hilsen,
+NTE Telekom AS
+
+=== t46
+sender: NTE Telekom
+received: 2025-12-10T12:16:29.356000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2025-12-11T01:00
+expect.end: 2025-12-11T06:00
+---
+Hei,
+
+Den 11.12.2025 fra kl. 01:00 til kl. 06:00 vil det bli utført arbeid i fibernettet.
+Berørt adresse er: Eksempelvegen 6.
+
+Dette arbeidet kan føre til at Altibox-tjenestene blir ustabile eller utilgjengelige i det nevnte tidsrommet. Ved problemer, vennligst ta strømmen av og sett den tilbake på både hjemmesentralen og dekoderen.
+
+Dersom problemene vedvarer, kontakt NTE Kundeservice på 00 00 00 00.
+
+Med vennlig hilsen,
+NTE Telekom AS
+
+=== t47
+sender: TRV
+received: 2026-02-02T17:00:37.598000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-02-05T07:00
+---
+Rødboksen hentes i Eksempelvegen og settes ved avfallsbeholderne, godt synlig fra vei 05.02.2026 07:00 Spørsmål ring TRV 00000000
+
+=== t48
+sender: TRV
+received: 2026-02-23T17:00:34.770000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-02-26T07:00
+---
+Rødboksen hentes i Eksempelfeltet og settes ved avfallsbeholderne, godt synlig fra vei 26.02.2026 07:00 Spørsmål ring TRV 00000000
+
+=== t49
+sender: TRV
+received: 2026-09-11T17:00:40.321000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-09-14T07:00
+---
+Vi henter rødboksen i Eksempelvegen 14.09.2026 07:00 Sett rødboksen ved avfallsbeholderne, godt synlig fra vei. Mvh TRV
+
+=== t50
+sender: +4759000001
+received: 2026-03-24T15:22:21.550000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-04-15T08:00
+expect.subject: AB12345
+---
+Timebekreftelse hos Eksempel Bil MBS - Regnr: AB12345
+Vi bekrefter deres time hos oss den 15.04.2026 kl.:  8.00 .
+
+For at vi skal kunne utføre arbeidet best mulig, setter vi pris på at bilen er så ren og ryddig som mulig ved levering.
+Dersom timen ikke passer, kontakt oss gjerne på 00 00 00 00.
+Vennlig hilsen
+ Eksempel Bil Trondheim AS
+
+=== t51
+sender: +4759000001
+received: 2026-04-20T08:50:10.281000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-04-27T08:00
+expect.subject: AB12345
+---
+Timebekreftelse hos Eksempel Bil MBS - Regnr: AB12345
+Vi bekrefter deres time hos oss den 27.04.2026 kl.:  8.00 .
+
+For at vi skal kunne utføre arbeidet best mulig, setter vi pris på at bilen er så ren og ryddig som mulig ved levering.
+Dersom timen ikke passer, kontakt oss gjerne på 00 00 00 00.
+Vennlig hilsen
+ Eksempel Bil Trondheim AS
+
+=== t52
+sender: +4759000001
+received: 2026-05-13T13:06:32.758000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-05-19T08:00
+expect.subject: AB12345
+---
+Timebekreftelse hos Eksempel Bil MBS - Regnr: AB12345
+Vi bekrefter deres time hos oss den 19.05.2026 kl.:  8.00 .
+
+For at vi skal kunne utføre arbeidet best mulig, setter vi pris på at bilen er så ren og ryddig som mulig ved levering.
+Dersom timen ikke passer, kontakt oss gjerne på 00 00 00 00.
+Vennlig hilsen
+ Eksempel Bil Trondheim AS
+
+=== t53
+sender: 27300000237152
+received: 2026-09-25T14:05:40.154000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-09-30T09:15
+expect.end: 2026-09-30T10:30
+---
+Hei. På vegne av Trondheim kommune vil vi kontrollere jording i forbindelse med vannmåler X1Y2Z3 i Eksempelvegen 6, 30.09.2026 kl. 09:15-10:30.
+Dette medfører ingen kostnad for deg.
+Svar 1 som svar på denne meldingen om dato og klokkeslett passer.
+Svar 2 som svar på denne meldingen dersom tiden ikke passer. Du vil da senere få tildelt ny dato og klokkeslett. 
+Mvh EKSEMPEL ELEKTRO AS post@example.no
+
+=== t54
+sender: 27300000237152
+received: 2026-09-25T14:10:35.981000+02:00
+mode: strict
+expect.kind: IGNORE
+expect.start: 2026-09-30T09:15
+expect.end: 2026-09-30T10:30
+---
+Takk for tilbakemelding omkring oppdrag i Eksempelvegen 6, 30.09.2026 kl. 09:15-10:30. Du svarte 1 - Dato og klokkeslett passer.
+
+=== t55
+sender: 27300000237152
+received: 2026-09-29T10:00:40.669000+02:00
+mode: strict
+expect.kind: REMINDER
+expect.start: 2026-09-30T09:15
+expect.end: 2026-09-30T10:30
+---
+Hei. Vi minner om tid for avtalt oppdrag i Eksempelvegen 6, 30.09.2026 kl. 09:15-10:30 som du tidligere har akseptert. Mvh, EKSEMPEL ELEKTRO AS, post@example.no 
+
+=== t56
+sender: UNIBUSS
+received: 2026-10-22T05:46:18.620000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-10-22T06:15
+---
+Du skal snart reise med Værnes Ekspressen. Vedlagt ligger kopi av din billett for reise torsdag 22.10.2026 klokken 06:15
+Billett: https://example.no/x
+
+=== t57
+sender: UNIBUSS
+received: 2026-10-22T16:16:17.463000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-10-22T16:45
+---
+Du skal snart reise med Værnes Ekspressen. Vedlagt ligger kopi av din billett for reise torsdag 22.10.2026 klokken 16:45
+Billett: https://example.no/x
+
+=== t58
+sender: HERTZ
+received: 2026-04-21T13:07:48.760000+02:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2026-05-04T08:00
+---
+Leiebil fra Hertz er reservert. Hentes EKSEMPEL BILSENTER, EKSEMPELVEIEN 1, den 4 mai 08:00.
+
+For å få utlevert leiebilen, sjekk inn på https://example.no/x
+
+Resnr: X1Y2Z3 (Husk førerkort)
+
+=== t59
+sender: +4759000002
+received: 2025-12-04T11:00:32.492000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2025-12-06T11:10
+---
+Hei! Vi håper dere nyter ferien. Når dere skal hjem blir dere hentet utenfor hotellet den 06.12.2025  11:10. (+/- 15 minutter). Vennlig hilsen Apollo
+
+=== t60
+sender: Apollo
+received: 2025-11-30T08:32:51.588000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2025-11-30T09:00
+---
+Velkommen til vårt informasjonsmøte! Vårt personale kommer til å fortelle mer om reisemålet og hva du kan gjøre og oppleve med oss eller på egen hånd., 
+Hvor: I resepsjonen
+Når: 30.11, kl. 09:00
+
+=== t61
+sender: +4790000001
+received: 2025-11-21T10:44:27.064000+01:00
+mode: strict
+expect.known-miss: date and time far apart (flight block)
+---
+Ref X1Y2Z3
+Flyinformasjon
+X1Y2Z3 21 NOV
+Trondheim - Brønnøysund
+Avg: 10:30
+Vi beklager forsinkelsen, men ber om at du møter opp til vanlig innsjekkstid - så vi kan få sendt avgårde flyet så raskt som mulig.
+Ny avgangstid: 10:45
+
+Om du du har videreforbindelse med fly i en sammenhengende billett, har vi oversikt over dette. Dersom forsinkelsen medfører at du mister din forbindelse vil vi automatisk booke deg om.
+
+Hilsen Widerøe
+
+Informasjon om vilkår og passasjerrettigheter;
+https://example.no/x
+
+=== t62
+sender: Phonero
+received: 2025-11-07T10:00:29.113000+01:00
+mode: strict
+expect.kind: CREATE
+expect.start: 2025-11-10T10:00
+---
+Mandag 10. november klokken 10:00 overføres nummeret ditt til Phonero. 
+
+Har du ikke mottatt ditt nye SIM-kort? Trykk her: https://example.no/x 
+
+Her har vi også samlet informasjon som kan være smart å vite før overføringen.
+
+Hilsen oss i Phonero

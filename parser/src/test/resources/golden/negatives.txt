@@ -1,0 +1,510 @@
+=== n01
+sender: Phonero
+received: 2025-11-06T08:46:33.430000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+For at overføringen skal skje på avtalt tidspunkt, trenger vi en bekreftelse fra deg som eier 00000000 i dag. 
+
+Bekreftelsen bør sendes så raskt som mulig. 
+
+Det er enkelt! For å bekrefte at FIRMA27 I FIRMA52 kan overta eierskap av ditt nummer, trykk her: https://example.no/x 
+
+Hilsen oss i Phonero
+
+=== n02
+sender: Phonero
+received: 2025-11-06T08:52:31.652000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Verifiseringskoden din er: 123456. Hilsen oss i Phonero
+
+=== n03
+sender: Phonero
+received: 2025-11-10T08:00:19.992000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Nå er det kun 2 timer til ditt nummer overføres til oss! Overføringen skjer klokken 10:00. 
+
+På dette tidspunktet må du sette ditt nye SIM-kort inn i telefonen. Det kan være lurt å slå telefonen av/på etter overføringen. 
+
+Har du ikke mottatt SIM-kortet? Ring oss på 00000000 så fort som mulig. 
+
+Hilsen oss i Phonero
+
+=== n04
+sender: Phonero
+received: 2025-11-10T10:32:28.405000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Velkommen som ny Phonero-kunde! Last ned appen Sted72 Phonero her: https://example.no/x Navn44 bruker nå, så har du alltid tilgang til din NAVN78- og STED68-kode, samt oppdatert oversikt over dataforbruket ditt. Med Sted72 Phonero er det også enkelt å kjøpe ekstra data med Firma25, i både inn- og utland. Hilsen oss i Phonero.
+
+=== n05
+sender: Apollo
+received: 2025-11-22T10:07:08.778000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Her kan du se sitteplassen din og sjekke inn på flyreisen med Apollo: https://example.no/x Navn24-innsjekkingen stenger 72h før avreisen. Vær ute i god tid for bagasjelevering og sikkerhetskontroll. God tur!
+
+=== n06
+sender: +4759000002
+received: 2025-11-28T17:18:55.659000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Varmt velkommen til Firma45 Sted28 i morgen. I dag er det Firma11 Sted77, og her på Firma45 Sted28 feirer vi med et eksklusivt tilbud: Bestiller du en av våre utflukter kun i dag, får du 10% rabatt på alle utflukter. Mitt personlige tips er vår egen populære øy-tur – en perfekt mulighet til å oppleve øyas høydepunkter, lokale smaker og skjulte perler. Benytt sjansen, tilbudet gjelder kun i dag frem til 29:59. Bruk rabattkoden X1Y2Z3. Vennlig hilsen, Navn5 Navn90, Firma10 Apollo Firma45 Sted28.
+
+=== n07
+sender: +4759000002
+received: 2025-11-28T18:39:03.620000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Hei,
+I morgen bærer det av sted til Navn70 de Sted45 & Sted64! På dette nummeret kan du nå oss i Apollo på sms, og via lenken finner du all informasjon om vår service på plass.
+
+https://example.no/x
+
+Velkommen!
+Team Firma45 Sted28
+
+=== n08
+sender: Phonero
+received: 2025-11-29T14:06:37.277000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Velkommen til Navn18! Prisene for bruk av mobil er de samme som i Firma88. Gratis nødnummer i NAVN72/STED82 er 112. Hilsen Phonero.
+
+=== n09
+sender: +4759000002
+received: 2025-12-01T10:00:41.866000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Hei! Jeg ville bare sende en liten hilsen og høre hvordan du har det. Håper oppholdet så langt er fint og at du trives. Skulle det være noe du lurer på eller trenger hjelp med, vil bestille en utflukt, leie en bil eller få andre tips til hva man kan gjøre så er det bare å si fra. Vi kommer også til Firma60 Navn44 i dag mandag & tirsdag kl. 09:00. Ønsker en fin ettermiddag. Vennlig hilsen, Navn59 Navn82, Apollo Firma45 Sted28
+
+=== n10
+sender: Phonero
+received: 2025-12-28T15:02:52.237000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Velkommen til Navn42! Prisene for bruk av mobil er de samme som i Firma88. Gratis nødnummer i NAVN72/STED82 er 112. Hilsen Phonero.
+
+=== n11
+sender: Phonero
+received: 2026-01-16T15:54:11.064000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Velkommen til Navn42! Prisene for bruk av mobil er de samme som i Firma88. Gratis nødnummer i NAVN72/STED82 er 112. Hilsen Phonero.
+
+=== n12
+sender: Helsenorge
+received: 2026-02-23T08:34:41.243000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n13
+sender: Helsenorge
+received: 2026-02-23T08:34:57.140000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått en melding med et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n14
+sender: Phonero
+received: 2026-02-26T17:35:20.074000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Velkommen til Navn42! Prisene for bruk av mobil er de samme som i Firma88. Gratis nødnummer i NAVN72/STED82 er 112. Hilsen Phonero.
+
+=== n15
+sender: Helsenorge
+received: 2026-02-27T08:45:22.516000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har et ulest innkallingsbrev på Helsenorge. Logg inn på Helsenorge og gå til Sted77 for å lese brevet.
+
+=== n16
+sender: TRV
+received: 2026-02-27T18:01:11.801000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Hei. Fra og med neste uke blir det endringer i tømmeplanen på din adresse på grunn av endringer i rutene. For oppdatert plan se https://example.no/x eller last ned appen Firma3 Trondheim. Har du allerede appen vil tømmeplan oppdateres automatisk. Mvh Trondheim Sted45
+
+=== n17
+sender: Helsenorge
+received: 2026-03-02T10:56:37.488000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n18
+sender: Helsenorge
+received: 2026-03-02T10:58:04.324000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en melding med et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n19
+sender: Helsenorge
+received: 2026-03-02T12:02:19.737000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en melding med et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n20
+sender: Helsenorge
+received: 2026-03-02T12:02:20.235000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n21
+sender: Helsenorge
+received: 2026-03-06T10:58:29.639000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har et ulest innkallingsbrev på Helsenorge. Logg inn på Helsenorge og gå til Sted77 for å lese brevet.
+
+=== n22
+sender: Helsenorge
+received: 2026-03-06T12:15:22.777000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har et ulest innkallingsbrev på Helsenorge. Logg inn på Helsenorge og gå til Sted77 for å lese brevet.
+
+=== n23
+sender: Helsenorge
+received: 2026-03-06T14:38:27.274000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n24
+sender: Helsenorge
+received: 2026-03-06T14:39:35.544000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en melding med et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n25
+sender: Helsenorge
+received: 2026-03-09T07:30:22.067000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en melding med et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n26
+sender: Helsenorge
+received: 2026-03-09T07:30:27.442000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n27
+sender: Helsenorge
+received: 2026-03-10T14:40:01.699000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har et ulest innkallingsbrev på Helsenorge. Logg inn på Helsenorge og gå til Sted77 for å lese brevet.
+
+=== n28
+sender: Helsenorge
+received: 2026-03-12T10:17:50.753000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n29
+sender: Helsenorge
+received: 2026-03-12T10:17:53.769000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en melding med et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n30
+sender: Helsenorge
+received: 2026-03-12T11:14:25.690000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n31
+sender: Helsenorge
+received: 2026-03-12T11:14:43.017000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått en melding med et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n32
+sender: Helsenorge
+received: 2026-03-12T12:24:33.285000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en melding med et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n33
+sender: Helsenorge
+received: 2026-03-12T12:24:34.661000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Per har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n34
+sender: Phonero
+received: 2026-03-27T18:23:57.768000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Velkommen til Navn42! Prisene for bruk av mobil er de samme som i Firma88. Gratis nødnummer i NAVN72/STED82 er 112. Hilsen Phonero.
+
+=== n35
+sender: +4759000001
+received: 2026-04-15T14:01:02.767000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Hei! Bilen er nå ferdig og klar for henting. Reg.nr. AB12345
+Hei! Bilen er nå ferdig og klar for henting.
+Betal enkelt på forhånd med Navn26 via link som sendes på FIRMA67, og hent bilen uten ventetid i skranken.
+Spørsmål? Nå oss enkelt uten telefonkø via https://example.no/x 
+Verksted har åpent man-fre kl. 07.30-17.00. Lørdag og søndag stengt.
+Hilsen Eksempel Bil Trondheim AS
+
+Meldingen kan ikke besvares.
+
+=== n36
+sender: +4759000001
+received: 2026-04-27T09:14:13.499000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Hei! Bilen er nå ferdig og klar for henting. Reg.nr. AB12345
+Hei! Bilen er nå ferdig og klar for henting.
+
+Spørsmål? Nå oss enkelt uten telefonkø via https://example.no/x 
+Verksted har åpent man-fre kl. 07.30-17.00. Lørdag og søndag stengt.
+Hilsen Eksempel Bil Trondheim AS
+
+Meldingen kan ikke besvares.
+
+=== n37
+sender: Helsenorge
+received: 2026-05-20T14:13:00.354000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått et brev. Logg inn på Helsenorge for å lese brevet.
+
+=== n38
+sender: TRV
+received: 2026-05-22T17:00:28.505000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Hei. Fra og med neste uke endres tømmedag på din adresse. For å følge med på hva som skal tømmes, finn din tømmeplan her: https://example.no/x Firma25 en riktig fin dag. Mvh Trondheim Sted45
+
+=== n39
+sender: Helsenorge
+received: 2026-06-11T13:09:18.177000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n40
+sender: Helsenorge
+received: 2026-06-11T13:09:32.489000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått en melding med et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n41
+sender: Phonero
+received: 2026-07-07T17:32:49.154000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Velkommen til Navn42! Prisene for bruk av mobil er de samme som i Firma88. Gratis nødnummer i NAVN72/STED82 er 112. Hilsen Phonero.
+
+=== n42
+sender: TRV
+received: 2026-08-07T17:00:37.395000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Hei. Fra og med neste uke endres tømmedag på din adresse. For å følge med på hva som skal tømmes, finn din tømmeplan her: https://example.no/x Firma25 en riktig fin dag. Mvh Trondheim Sted45
+
+=== n43
+sender: Helsenorge
+received: 2026-09-21T15:16:34.448000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n44
+sender: Helsenorge
+received: 2026-09-21T15:16:50.725000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått en melding med et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n45
+sender: Phonero
+received: 2026-10-09T11:21:18.963000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Velkommen til Navn42! Prisene for bruk av mobil er de samme som i Firma88. Gratis nødnummer i NAVN72/STED82 er 112. Hilsen Phonero.
+
+=== n46
+sender: Helsenorge
+received: 2026-10-12T13:53:55.156000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Lars Erik Jon, du har fått en melding fra Navn16 Legesenter AS. Logg inn på Helsenorge for å lese den.
+
+=== n47
+sender: TRV
+received: 2026-10-18T17:00:59.804000+02:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Hei. På grunn av driftsmessige utfordringer vil innsamlingen av rødbokser i ditt område foregå over to dager. Henting i Eksempelfeltet vil bli gjennomført onsdag 21 eller torsdag 22 oktober. Sett rødboksen ved avfallsbeholderne, godt synlig fra vei. Mvh TRV.
+
+=== n48
+sender: Tannklinikk
+received: 2026-11-02T13:10:21.289000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Hei! Ola vil få time for kontroll om 6 måneder. Ta kontakt før ved behov eller ved spørsmål. Med vennlig hilsen Solberg tannklinikk, 00 00 00 00.
+
+=== n49
+sender: Helsenorge
+received: 2026-11-10T09:03:21.349000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått en time hos ST. EKSEMPEL HOSPITAL HF. Logg inn på Helsenorge for å se informasjon om timen.
+
+=== n50
+sender: Helsenorge
+received: 2026-11-10T09:03:37.627000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har fått et innkallingsbrev på Helsenorge. Gå til Sted77 for å se om det må gjøres forberedelser til timen.
+
+=== n51
+sender: Helsenorge
+received: 2026-11-14T09:08:05.819000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Ola har et ulest innkallingsbrev på Helsenorge. Logg inn på Helsenorge og gå til Sted77 for å lese brevet.
+
+=== n52
+sender: TRV
+received: 2026-12-04T16:33:02.085000+01:00
+mode: strict
+expect.kind: NONE_OR_IGNORE
+---
+Hei. Du får tømt restavfall kommende uke. Pga julen går det nesten 5 uker til neste restavfallstømming. For å unngå overfylt restavfallsbeholder er det viktig at du sorterer godt. Glanset julegavepapir er restavfall, men vent med å kaste det i beholderen til du har plass. Julegavepapir kan også leveres gratis på gjenvinningsstasjonen. Mvh Trondheim Sted45
+
+=== n53
+sender: Vipps
+received: 2025-11-23T19:52:12.148000+01:00
+mode: strict
+expect.kind: IGNORE
+---
+Hei! Logget du nettopp inn på en ny telefon eller nytt nettbrett? Hvis det ikke var deg, kontakt oss så snart som mulig.
+
+Telefon/nettbrett: Samsung Sted63 NAVN63
+Sted: Norge
+Tidspunkt: 23.11.2025 19:52 (NAVN76)
+
+Hilsen oss i Firma25
+
+=== n54
+sender: 04800
+received: 2026-06-15T11:09:10.665000+02:00
+mode: strict
+expect.kind: IGNORE
+---
+Hei!
+En ny enhet har aktivert FIRMA26 Sted36 i ditt navn: 
+
+
+15 jun. 2026 11:08
+Lars sin NAVN63
+
+Hvis du ikke gjorde dette selv, ber vi deg ringe oss så fort som mulig på 00 00 00 00 for å unngå mulige svindelforsøk.
+Hvis dette ble gjort av deg, kan du se bort fra denne meldingen.
+
+
+Hilsen FIRMA26
+
+=== n55
+sender: +4759000001
+received: 2026-04-15T14:01:02.767000+02:00
+mode: strict
+expect.kind: IGNORE
+---
+Hei! Bilen er nå ferdig og klar for henting. Reg.nr. AB12345
+Hei! Bilen er nå ferdig og klar for henting.
+Betal enkelt på forhånd med Navn26 via link som sendes på FIRMA67, og hent bilen uten ventetid i skranken.
+Spørsmål? Nå oss enkelt uten telefonkø via https://example.no/x 
+Verksted har åpent man-fre kl. 07.30-17.00. Lørdag og søndag stengt.
+Hilsen Eksempel Bil Trondheim AS
+
+Meldingen kan ikke besvares.
+
+=== n56
+sender: +4759000001
+received: 2026-04-27T09:14:13.499000+02:00
+mode: strict
+expect.kind: IGNORE
+---
+Hei! Bilen er nå ferdig og klar for henting. Reg.nr. AB12345
+Hei! Bilen er nå ferdig og klar for henting.
+
+Spørsmål? Nå oss enkelt uten telefonkø via https://example.no/x 
+Verksted har åpent man-fre kl. 07.30-17.00. Lørdag og søndag stengt.
+Hilsen Eksempel Bil Trondheim AS
+
+Meldingen kan ikke besvares.

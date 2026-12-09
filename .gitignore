@@ -1,0 +1,42 @@
+# ── Gradle ────────────────────────────────────────────────────────────────────
+.gradle/
+build/
+.kotlin/
+
+# Machine-specific: sdk.dir points at this checkout's Android SDK.
+local.properties
+
+# ── Android build outputs ─────────────────────────────────────────────────────
+*.apk
+*.aab
+*.ap_
+*.aar
+*.dex
+*.class
+captures/
+.cxx/
+output.json
+dist/
+
+# ── Signing - never commit a key or its passwords ─────────────────────────────
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# ── Private data - SMS exports never leave the machine ────────────────────────
+dumps/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Tooling ───────────────────────────────────────────────────────────────────
+.claude/
+CLAUDE.md
