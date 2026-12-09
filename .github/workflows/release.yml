@@ -43,15 +43,22 @@ jobs:
             echo "name=0.0.0-dev" >> "$GITHUB_OUTPUT"
           fi
 
+      # tags need the real key, dry runs without it fall back to a throwaway debug key
       - name: Decode the release keystore
+        id: keystore
         env:
           KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
         run: |
           if [ -z "$KEYSTORE_BASE64" ]; then
-            echo "::error::Secret ANDROID_KEYSTORE_BASE64 is empty. It must exist in the 'release' environment (Settings -> Environments -> release -> Environment secrets), not as a repository variable."
-            exit 1
+            if [ "${{ github.ref_type }}" = "tag" ]; then
+              echo "::error::Secret ANDROID_KEYSTORE_BASE64 is empty. It must exist in the 'release' environment (Settings -> Environments -> release -> Environment secrets), not as a repository variable."
+              exit 1
+            fi
+            echo "::warning::No release keystore, the APK is signed with a throwaway debug key and can't update a release install."
+            exit 0
           fi
           echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
+          echo "path=$RUNNER_TEMP/release.jks" >> "$GITHUB_OUTPUT"
 
       - name: Run unit tests
         run: ./gradlew :parser:test
@@ -59,7 +66,7 @@ jobs:
       - name: Build the release APK
         env:
           VERSION_NAME:      ${{ steps.version.outputs.name }}
-          KEYSTORE_PATH:     ${{ runner.temp }}/release.jks
+          KEYSTORE_PATH:     ${{ steps.keystore.outputs.path }}
           KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           KEY_ALIAS:         ${{ secrets.ANDROID_KEY_ALIAS }}
           KEY_PASSWORD:      ${{ secrets.ANDROID_KEY_PASSWORD }}
